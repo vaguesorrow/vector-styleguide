@@ -12,18 +12,23 @@
 </head>
 <body>
   <a class="skip button" href="#main">К содержанию</a>
-  <header class="site-header">
-    <div class="wrap header-inner">
-      <a href="#top" class="brand" aria-label="Вектор, начало страницы">
-        <img src="./assets/logo-yellow.svg" width="40" height="38" alt="">
-        <span>вектор</span>
-      </a>
-      <nav aria-label="Быстрые ссылки">
-        <a href="#contents">Разделы</a>
-        <a href="#materials">Материалы</a>
+  <aside class="contents" id="contents">
+    <a class="brand" href="#top"><img src="./assets/logo-yellow.svg" width="40" height="38" alt=""><span>вектор</span></a>
+    <button class="button contents-toggle" type="button" aria-expanded="false" aria-controls="section-links" hidden>Оглавление</button>
+      <nav id="section-links" aria-label="Оглавление">
+        <ul>
+          <li><a href="#about">О проекте</a></li>
+          <li><a href="#logo">Логотип</a></li>
+          <li><a href="#colors">Цвета</a></li>
+          <li><a href="#type">Типографика</a></li>
+          <li><a href="#composition">Сетка и композиция</a></li>
+          <li><a href="#graphics">Фирменная графика</a></li>
+          <li><a href="#pattern">Паттерн</a></li>
+          <li><a href="#applications">Носители</a></li>
+        </ul>
       </nav>
-    </div>
-  </header>
+  </aside>
+  <div class="page">
 
   <main id="main" tabindex="-1">
     <div class="wrap">
@@ -31,35 +36,15 @@
         <div class="hero-copy">
           <h1 id="title">Стайлгайд<br>Вектора</h1>
           <p>Вектор помогает иностранным абитуриентам поступать в российские вузы. Выбираешь вуз, программу и способ поступления, а сервис собирает маршрут с документами, шагами и сроками подачи.</p>
-          <a class="button button-accent" href="#materials">Скачать материалы</a>
         </div>
         <figure class="hero-art">
           <div class="hero-mark">
             <img src="./assets/logo-yellow.svg" width="120" height="114" alt="">
             <span>вектор</span>
           </div>
-          <svg class="hero-route" viewBox="0 0 520 390" aria-hidden="true">
-            <path d="M 0 290 H 120 L 340 70 H 474 M 425 21 L 474 70 L 425 119" fill="none" stroke="currentColor" stroke-width="2" vector-effect="non-scaling-stroke"/>
-            <circle cx="119" cy="290" r="7" fill="var(--color-accent)" stroke="currentColor" stroke-width="2" vector-effect="non-scaling-stroke"/>
-          </svg>
-          <figcaption>Краткий знак и наборная подпись. Полная версия ждёт экспорта.</figcaption>
         </figure>
       </section>
 
-      <nav class="contents" id="contents" aria-labelledby="contents-title">
-        <h2 id="contents-title">Оглавление</h2>
-        <ul>
-          <li><a href="#about">О проекте</a></li>
-          <li><a href="#logo">Логотип</a></li>
-          <li><a href="#colors">Цвета</a></li>
-          <li><a href="#type">Типографика</a></li>
-          <li><a href="#composition">Композиция</a></li>
-          <li><a href="#graphics">Графика</a></li>
-          <li><a href="#pattern">Паттерн</a></li>
-          <li><a href="#applications">Носители</a></li>
-          <li><a href="#materials">Материалы</a></li>
-        </ul>
-      </nav>
 
       <section class="chapter" id="about" aria-labelledby="about-title">
         <header class="section-head">
@@ -69,7 +54,7 @@
         <div class="triptych">
           <article><h3>Выбираю вуз</h3><p>Сравни программы и условия поступления.</p></article>
           <article><h3>Поступаю</h3><p>Собери документы и проверь сроки подачи.</p></article>
-          <article><h3>Адаптируюсь</h3><p>Разберись с учёбой и бытом после приезда.</p></article>
+          <article><h3>Адаптируюсь</h3><p>Разберись с учебой и бытом после приезда.</p></article>
         </div>
         <div class="split notes">
           <div>
@@ -77,7 +62,7 @@
             <ul class="ruled-list">
               <li>Понятный язык</li>
               <li>Следующий шаг</li>
-              <li>Учёт разного опыта</li>
+              <li>Учет разного опыта</li>
               <li>Истории из первых рук</li>
             </ul>
           </div>
@@ -85,7 +70,7 @@
             <h3>Голос Вектора</h3>
             <p>Говорим как старшекурсница-бадди. Обращаемся на «ты», спокойно объясняем действие и поддерживаем.</p>
             <blockquote>«Проверь список документов для своей программы».</blockquote>
-            <blockquote>«Если даты расходятся, отправь обе ссылки в приёмную комиссию».</blockquote>
+            <blockquote>«Если даты расходятся, отправь обе ссылки в приемную комиссию».</blockquote>
           </div>
         </div>
       </section>
@@ -100,33 +85,55 @@
             <div class="stage stage-warm">
               <div class="header-example brand"><img src="./assets/logo-yellow.svg" width="60" height="57" alt=""><span>вектор</span></div>
             </div>
-            <figcaption><strong>Шапка</strong><span>Демонстрационный набор для полной версии</span></figcaption>
+            <figcaption><strong>Шапка</strong><span>Полная версия на светлом фоне</span></figcaption>
           </figure>
           <figure class="sample">
             <div class="stage stage-yellow">
-              <div class="avatar"><img src="./assets/logo-black.svg" width="60" height="57" alt="Тёмная версия краткого знака с Веком"></div>
+              <div class="avatar"><img src="./assets/logo-black.svg" width="60" height="57" alt="Темная версия краткого знака с Веком"></div>
             </div>
             <figcaption><strong>Аватар</strong><span>Краткий знак из медиасервиса</span></figcaption>
           </figure>
         </div>
         <figure class="sample clearspace">
-          <div class="stage">
-            <div class="clear-area"><img src="./assets/logo-yellow.svg" width="90" height="86" alt="Краткий знак внутри условного охранного поля"></div>
+          <div class="split clearspace-diagrams">
+            <div class="stage">
+            <div class="clear-area">
+              <div class="clear-mark">
+                <img src="./assets/logo-yellow.svg" width="60" height="57" alt="">
+                <span>вектор</span>
+              </div>
+              <span class="clear-corner" aria-hidden="true">½ H</span><span class="clear-corner" aria-hidden="true">½ H</span>
+              <span class="clear-corner" aria-hidden="true">½ H</span><span class="clear-corner" aria-hidden="true">½ H</span>
+              <span class="clear-height" aria-hidden="true">H</span>
+            </div>
+            <p class="clear-label">Полная версия</p>
+            </div>
+            <div class="stage">
+            <div class="clear-area">
+              <div class="clear-mark">
+                <img src="./assets/logo-yellow.svg" width="60" height="57" alt="Век">
+              </div>
+              <span class="clear-corner" aria-hidden="true">½ H</span><span class="clear-corner" aria-hidden="true">½ H</span>
+              <span class="clear-corner" aria-hidden="true">½ H</span><span class="clear-corner" aria-hidden="true">½ H</span>
+              <span class="clear-height" aria-hidden="true">H</span>
+            </div>
+            <p class="clear-label">Краткая версия</p>
+            </div>
           </div>
-          <figcaption><strong>Охранное поле</strong><span>Оставляй свободное место вокруг знака. Схема условная, размеры и минимальный масштаб ждут сверки по fr 9–10.</span></figcaption>
+          <figcaption><strong>Охранное поле</strong><span>H — высота логотипа. Отступ с каждой стороны равен ½ H. Квадраты по углам показывают размер отступа.</span></figcaption>
         </figure>
         <h3 class="subhead">Три ошибки</h3>
         <div class="triptych logo-errors">
           <figure><div class="stage stretch"><img src="./assets/logo-yellow.svg" width="60" height="57" alt="Знак растянут по горизонтали"></div><figcaption>Растяжение</figcaption></figure>
           <figure><div class="stage crop"><div><img src="./assets/logo-yellow.svg" width="60" height="57" alt="Край знака обрезан"></div></div><figcaption>Кадрирование</figcaption></figure>
-          <figure><div class="stage noisy"><img src="./assets/logo-yellow.svg" width="60" height="57" alt="Знак теряется на пёстром фоне"></div><figcaption>Пёстрый фон</figcaption></figure>
+          <figure><div class="stage noisy"><img src="./assets/logo-yellow.svg" width="60" height="57" alt="Знак теряется на пестром фоне"></div><figcaption>Пестрый фон</figcaption></figure>
         </div>
       </section>
 
       <section class="chapter" id="colors" aria-labelledby="colors-title">
         <header class="section-head">
           <h2 id="colors-title">Цвета</h2>
-          <p>Светлая база, тёмный текст и жёлтый акцент. Названия ролей и значения приведены по заданию до сверки заливок и стилей Figma.</p>
+          <p>Светлая база, темный текст и желтый акцент.</p>
         </header>
         <div class="swatches">
           <article class="swatch base"><div class="swatch-color"></div><div class="swatch-data"><h3>База</h3><span>Figma · base</span><code>--color-base</code><div class="hex-row"><code class="hex" data-token="--color-base">#FFFEF2</code><button type="button" hidden>Копировать</button></div></div></article>
@@ -141,8 +148,7 @@
         </div>
         <p class="copy-status" role="status"></p>
         <div class="split notes">
-          <div><h3>Статусы</h3><p>Значения для ошибки, предупреждения, успеха и информации ждут сверки. Для успеха подпись и образец в презентации расходятся.</p></div>
-          <div><h3>Текст и действие</h3><div class="contrast"><span>Тёмный текст на светлом</span><a class="button button-accent" href="#graphics">Следующий шаг</a></div></div>
+          <div><h3>Текст и действие</h3><div class="contrast"><span>Темный текст на светлом</span><a class="button button-accent" href="#graphics">Следующий шаг</a></div></div>
         </div>
       </section>
 
@@ -164,18 +170,57 @@
 
       <section class="chapter" id="composition" aria-labelledby="composition-title">
         <header class="section-head">
-          <h2 id="composition-title">Композиция</h2>
+          <h2 id="composition-title">Сетка и композиция</h2>
           <p>Выравнивай блоки по колонкам, сохраняй свободное поле и выделяй одно главное действие.</p>
         </header>
-        <figure class="sample web-grid">
-          <div class="demo-toolbar"><h3>Веб-страница</h3><label class="grid-toggle"><input id="grid-switch" type="checkbox" aria-controls="grid-demo"> Сетка</label></div>
-          <div class="web-demo" id="grid-demo">
-            <div class="demo-heading"><p class="type-h3">Твой маршрут поступления</p><p>Выбери вуз, программу и способ поступления.</p></div>
-            <img src="./assets/logo-yellow.svg" width="120" height="114" alt="">
-            <div class="demo-steps"><span>Выбор вуза</span><span>Документы</span><span>Подача</span></div>
-          </div>
-          <figcaption><strong>Модульная сетка</strong><span>12 колонок в десктопном превью. Четыре колонки для телефона и отступы показаны для примера.</span></figcaption>
-        </figure>
+        <div class="grid-specs">
+          <figure class="sample grid-spec">
+            <h3>Десктоп · 1440 px</h3>
+            <div class="grid-preview">
+              <svg viewBox="0 0 1440 100" preserveAspectRatio="none" aria-hidden="true">
+                <rect x="48" width="90" height="100"/>
+                <rect x="162" width="90" height="100"/>
+                <rect x="276" width="90" height="100"/>
+                <rect x="390" width="90" height="100"/>
+                <rect x="504" width="90" height="100"/>
+                <rect x="618" width="90" height="100"/>
+                <rect x="732" width="90" height="100"/>
+                <rect x="846" width="90" height="100"/>
+                <rect x="960" width="90" height="100"/>
+                <rect x="1074" width="90" height="100"/>
+                <rect x="1188" width="90" height="100"/>
+                <rect x="1302" width="90" height="100"/>
+              </svg>
+            </div>
+            <dl class="grid-metrics">
+              <div><dt>Колонки</dt><dd>12</dd></div>
+              <div><dt>Поля</dt><dd>48 px</dd></div>
+              <div><dt>Межколонник</dt><dd>24 px</dd></div>
+              <div><dt>Тип</dt><dd>Stretch</dd></div>
+            </dl>
+          </figure>
+          <figure class="sample grid-spec grid-spec-mobile">
+            <h3>Мобильный · 390 px</h3>
+            <div class="grid-preview">
+              <svg viewBox="0 0 390 100" preserveAspectRatio="none" aria-hidden="true">
+                <rect x="16" width="80.5" height="100"/>
+                <rect x="108.5" width="80.5" height="100"/>
+                <rect x="201" width="80.5" height="100"/>
+                <rect x="293.5" width="80.5" height="100"/>
+              </svg>
+            </div>
+            <dl class="grid-metrics">
+              <div><dt>Колонки</dt><dd>4</dd></div>
+              <div><dt>Поля</dt><dd>16 px</dd></div>
+              <div><dt>Межколонник</dt><dd>12 px</dd></div>
+              <div><dt>Тип</dt><dd>Stretch</dd></div>
+            </dl>
+          </figure>
+        </div>
+        <div class="outline-example">
+          <div class="outline-demo"><span class="button button-accent">Выбрать вуз</span></div>
+          <div><h3>Обводки и углы</h3><p>Обводка карточек и кнопок — 1 px, цвет — <code>#151200</code>. Радиус углов — <code>0</code>. Желтая кнопка всегда с темной обводкой.</p></div>
+        </div>
         <div class="split edge composition-pair">
           <figure class="sample">
             <div class="comparisons">
@@ -189,7 +234,7 @@
               <div class="cover layout-guide"><span>Носитель</span><div class="arrow-guide"></div><b>Подпись</b></div>
               <div class="cover print-final"><img src="./assets/black-arrow.svg" width="85" height="85" alt=""><span>Вектор</span></div>
             </div>
-            <figcaption><strong>Печатный носитель</strong><span>Схема по приёму из fr 14. Крупная стрелка задаёт направление.</span></figcaption>
+            <figcaption><strong>Печатный носитель</strong><span>Схема по приему из fr 14. Крупная стрелка задает направление.</span></figcaption>
           </figure>
         </div>
         <p class="source"><a href="https://www.figma.com/design/NKLZ9mOkEdya1U2QTUxnNR/?node-id=483-1349">Рабочие веб-макеты в Figma</a></p>
@@ -198,37 +243,32 @@
       <section class="chapter" id="graphics" aria-labelledby="graphics-title">
         <header class="section-head">
           <h2 id="graphics-title">Фирменная графика</h2>
-          <p>Век показывает путь. Тор задаёт вопросы и помогает разобраться, где нужна подсказка.</p>
+          <p>Век показывает путь. Тор задает вопросы и помогает разобраться, где нужна подсказка.</p>
         </header>
         <div class="split edge">
-          <figure class="sample"><div class="stage stage-yellow mascot"><img src="./assets/logo-yellow.svg" width="180" height="171" loading="lazy" alt="Век, жёлтый персонаж в форме стрелки"></div><figcaption><strong>Век</strong><span>Жёлтый маскот-стрелка</span></figcaption></figure>
-          <figure class="sample"><div class="stage stage-warm mascot"><img src="./assets/tor.svg" width="145" height="156" loading="lazy" alt="Тор, тёмный персонаж в форме бублика"></div><figcaption><strong>Тор</strong><span>Тёмный маскот-бублик</span></figcaption></figure>
+          <figure class="sample"><div class="stage stage-yellow mascot"><img src="./assets/logo-yellow.svg" width="180" height="171" loading="lazy" alt="Век, желтый персонаж в форме стрелки"></div><figcaption><strong>Век</strong><span>Желтый маскот-стрелка</span></figcaption></figure>
+          <figure class="sample"><div class="stage stage-warm mascot"><img src="./assets/tor.svg" width="145" height="156" loading="lazy" alt="Тор, темный персонаж в форме бублика"></div><figcaption><strong>Тор</strong><span>Темный маскот-бублик</span></figcaption></figure>
         </div>
         <div class="split mascot-context">
           <div><img src="./assets/logo-yellow.svg" width="60" height="57" alt=""><div><h3>Следующий шаг</h3><p>Проверь, до какого числа вуз принимает документы.</p></div></div>
           <div><img src="./assets/tor.svg" width="55" height="59" alt=""><div><h3>Вопросы о поступлении</h3><p>У тебя две даты подачи? Уточни, к чему относится каждая.</p></div></div>
         </div>
-        <div class="split edge graphics-arrows">
-          <figure class="sample"><div class="stage"><svg width="300" height="88" viewBox="0 0 300 88" aria-hidden="true"><path d="M 10 67 H 125 L 168 24 H 282 M 260 3 L 282 24 L 260 45" fill="none" stroke="currentColor" stroke-width="2"/></svg></div><figcaption><strong>Маршрутная линия</strong><span>Связывает шаги и показывает переход.</span></figcaption></figure>
-          <figure class="sample"><div class="stage stage-yellow"><img class="big-arrow" src="./assets/black-arrow.svg" width="85" height="85" alt=""></div><figcaption><strong>Графическая стрелка</strong><span>Задаёт направление и работает в крупном масштабе.</span></figcaption></figure>
-        </div>
-        <div class="split notes">
-          <div><h3>Кнопки</h3><div class="button-samples"><a class="button button-accent" href="#composition">Посмотреть сетку</a><a class="button button-accent" href="#materials">Забрать файлы <img class="button-icon" src="./assets/black-arrow.svg" width="16" height="16" alt=""></a></div></div>
-          <div><h3>Иконки</h3><ul class="icons"><li><img src="./assets/icon-save.svg" width="22" height="25" alt=""> Сохранить</li><li><img src="./assets/icon-send.svg" width="25" height="24" alt=""> Отправить</li></ul></div>
-        </div>
+        <figure class="sample graphics-arrow">
+          <div class="stage stage-yellow"><img class="big-arrow" src="./assets/black-arrow.svg" width="100" height="100" alt="Фирменная стрелка Вектора"></div>
+          <figcaption><strong>Фирменная стрелка</strong><span>Крупный акцент на обложках и носителях.</span></figcaption>
+        </figure>
       </section>
 
       <section class="chapter" id="pattern" aria-labelledby="pattern-title">
         <header class="section-head">
           <h2 id="pattern-title">Паттерн</h2>
-          <p>Вариант на согласование. Четыре поворота рабочей стрелки образуют жёлтую плитку.</p>
+          <p>Четыре поворота рабочей стрелки образуют желтую плитку.</p>
         </header>
         <div class="triptych pattern">
-          <figure><div class="stage"><img src="./assets/arrow-repeat-proposal.svg" width="144" height="144" alt="Плитка из четырёх стрелок"></div><figcaption>Одна плитка</figcaption></figure>
+          <figure><div class="stage"><img src="./assets/arrow-repeat-proposal.svg" width="144" height="144" alt="Плитка из четырех стрелок"></div><figcaption>Одна плитка</figcaption></figure>
           <figure><div class="stage pattern-repeat" role="img" aria-label="Повторяющиеся плитки со стрелками"></div><figcaption>Повтор</figcaption></figure>
           <figure><div class="stage pattern-object"><div class="folder"><span>вектор</span></div></div><figcaption>Пример на папке</figcaption></figure>
         </div>
-        <p class="source"><a href="./assets/arrow-repeat-proposal.svg" download>Скачать вариант раппорта · SVG</a></p>
       </section>
 
       <section class="chapter" id="applications" aria-labelledby="applications-title">
@@ -247,33 +287,22 @@
           </figure>
         </div>
         <div class="split edge digital">
-          <figure class="sample"><img src="./assets/web-home.webp" width="1200" height="800" loading="lazy" alt="Главная медиасервиса: вводный текст и жёлтый Век справа"><figcaption><strong>Главная</strong><span>Выдели Века как ориентир рядом с первым действием.</span></figcaption></figure>
-          <figure class="sample"><img src="./assets/web-article.webp" width="1200" height="800" loading="lazy" alt="Статья медиасервиса с заголовком в жёлтой плашке"><figcaption><strong>Статья</strong><span>Собери заголовок и метаданные на жёлтой плашке.</span></figcaption></figure>
+          <figure class="sample"><img src="./assets/web-home.webp" width="1200" height="800" loading="lazy" alt="Главная медиасервиса: вводный текст и желтый Век справа"><figcaption><strong>Главная</strong><span>Выдели Века как ориентир рядом с первым действием.</span></figcaption></figure>
+          <figure class="sample"><img src="./assets/web-article.webp" width="1200" height="800" loading="lazy" alt="Статья медиасервиса с заголовком в желтой плашке"><figcaption><strong>Статья</strong><span>Собери заголовок и метаданные на желтой плашке.</span></figcaption></figure>
         </div>
       </section>
 
-      <section class="chapter materials" id="materials" aria-labelledby="materials-title">
-        <header class="section-head">
-          <h2 id="materials-title">Материалы</h2>
-          <a class="button button-accent" href="./downloads/vector-kit.zip" download>Скачать набор · ZIP</a>
-        </header>
-        <ul class="download-list">
-          <li><h3>Логотип и маскоты</h3><div><a href="./assets/logo-yellow.svg" download>Жёлтый знак / Век · SVG</a><a href="./assets/logo-black.svg" download>Тёмный знак · SVG</a><a href="./assets/tor.svg" download>Тор · SVG</a></div></li>
-          <li><h3>Графика</h3><div><a href="./assets/black-arrow.svg" download>Стрелка · SVG</a><a href="./assets/icon-save.svg" download>Сохранить · SVG</a><a href="./assets/icon-send.svg" download>Отправить · SVG</a></div></li>
-          <li><h3>Токены</h3><div><a href="./styles/tokens.css" download>Палитра и состояния действий · CSS</a></div></li>
-          <li><h3>Вариант на согласование</h3><div><a href="./assets/arrow-repeat-proposal.svg" download>Плитка паттерна · SVG</a></div></li>
-          <li><h3>Исходники</h3><div><a href="https://www.figma.com/design/NKLZ9mOkEdya1U2QTUxnNR/?node-id=14-4">Презентация в Figma</a><a href="https://www.figma.com/design/NKLZ9mOkEdya1U2QTUxnNR/?node-id=27-668">Компоненты в Figma</a><a href="./assets/manifest.json" download>Происхождение файлов · JSON</a><span>Узел шаблона обложки ждёт сверки.</span></div></li>
-        </ul>
-      </section>
+
     </div>
   </main>
 
-  <footer class="site-footer">
-    <div class="wrap footer-inner">
-      <a href="#top" class="brand" aria-label="Вектор, к началу страницы"><img src="./assets/logo-black.svg" width="40" height="38" alt=""><span>вектор</span></a>
-      <nav aria-label="Источники"><a href="https://www.figma.com/design/NKLZ9mOkEdya1U2QTUxnNR/?node-id=14-4">Figma</a><a href="https://t.me/vector_alma">Telegram</a></nav>
-      <a href="#contents">К оглавлению</a>
-    </div>
-  </footer>
+    <footer class="site-footer">
+      <div class="wrap footer-inner">
+        <a href="#top" class="brand" aria-label="Вектор, к началу страницы"><img src="./assets/logo-black.svg" width="40" height="38" alt=""><span>вектор</span></a>
+        <p>Мочалова Алина</p>
+        <a href="https://t.me/vector_alma">Telegram</a>
+      </div>
+    </footer>
+  </div>
 </body>
 </html>
