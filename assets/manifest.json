@@ -1,0 +1,95 @@
+{
+  "figmaLinks": "Указан ближайший известный узел или страница для сверки. Ссылки для производных примеров указывают на референс.",
+  "files": [
+    {
+      "name": "Жёлтый краткий знак, Век",
+      "path": "assets/logo-yellow.svg",
+      "purpose": "Аватар, шапка и поза маскота",
+      "figma": "https://www.figma.com/design/NKLZ9mOkEdya1U2QTUxnNR/?node-id=14-4",
+      "frame": "fr 9–11",
+      "source": "app/assets/images/logo-yellow.svg",
+      "inKit": true
+    },
+    {
+      "name": "Тёмный краткий знак",
+      "path": "assets/logo-black.svg",
+      "purpose": "Знак для акцентной подложки",
+      "figma": "https://www.figma.com/design/NKLZ9mOkEdya1U2QTUxnNR/?node-id=14-4",
+      "frame": "fr 9–10",
+      "source": "app/assets/images/logo-black.svg",
+      "inKit": true
+    },
+    {
+      "name": "Тор",
+      "path": "assets/tor.svg",
+      "purpose": "Цельная поза маскота с глазами",
+      "figma": "https://www.figma.com/design/NKLZ9mOkEdya1U2QTUxnNR/?node-id=483-1349",
+      "frame": "ДЛЯ КОДА",
+      "source": "Слои фигуры из app/assets/images/card2.svg",
+      "inKit": true
+    },
+    {
+      "name": "Рабочая стрелка",
+      "path": "assets/black-arrow.svg",
+      "purpose": "Навигация и направление",
+      "figma": "https://www.figma.com/design/NKLZ9mOkEdya1U2QTUxnNR/?node-id=27-668",
+      "frame": "компоненты",
+      "source": "app/assets/images/black_arrow.svg",
+      "inKit": true
+    },
+    {
+      "name": "Сохранить",
+      "path": "assets/icon-save.svg",
+      "purpose": "Иконка действия",
+      "figma": "https://www.figma.com/design/NKLZ9mOkEdya1U2QTUxnNR/?node-id=27-668",
+      "frame": "компоненты",
+      "source": "app/assets/images/icon-save.svg",
+      "inKit": true
+    },
+    {
+      "name": "Отправить",
+      "path": "assets/icon-send.svg",
+      "purpose": "Иконка действия",
+      "figma": "https://www.figma.com/design/NKLZ9mOkEdya1U2QTUxnNR/?node-id=27-668",
+      "frame": "компоненты",
+      "source": "app/assets/images/icon-send.svg",
+      "inKit": true
+    },
+    {
+      "name": "Главная медиасервиса",
+      "path": "assets/web-home.webp",
+      "purpose": "Пример применения маскота",
+      "figma": "https://www.figma.com/design/NKLZ9mOkEdya1U2QTUxnNR/?node-id=483-1349",
+      "frame": "ДЛЯ КОДА",
+      "source": "Снимок локальной версии медиасервиса",
+      "inKit": false
+    },
+    {
+      "name": "Статья медиасервиса",
+      "path": "assets/web-article.webp",
+      "purpose": "Пример жёлтой плашки заголовка",
+      "figma": "https://www.figma.com/design/NKLZ9mOkEdya1U2QTUxnNR/?node-id=485-1350",
+      "frame": "Статья",
+      "source": "Снимок локальной версии медиасервиса",
+      "inKit": false
+    },
+    {
+      "name": "Плитка со стрелками",
+      "path": "assets/arrow-repeat-proposal.svg",
+      "purpose": "Вариант паттерна на согласование",
+      "figma": "https://www.figma.com/design/NKLZ9mOkEdya1U2QTUxnNR/?node-id=27-668",
+      "frame": "компоненты",
+      "source": "Композиция из рабочей стрелки black-arrow.svg",
+      "inKit": false
+    },
+    {
+      "name": "Цветовые токены",
+      "path": "styles/tokens.css",
+      "purpose": "Палитра и состояния действий",
+      "figma": "https://www.figma.com/design/NKLZ9mOkEdya1U2QTUxnNR/?node-id=14-4",
+      "frame": "fr 12",
+      "source": "Стартовые значения из задания",
+      "inKit": true
+    }
+  ]
+}

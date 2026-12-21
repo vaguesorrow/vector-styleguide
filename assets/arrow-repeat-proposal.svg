@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="144" viewBox="0 0 144 144" fill="none">
+<rect width="144" height="144" fill="#FFE100"/>
+<defs>
+<g id="arrow">
+<path d="M2.45233 0.756852C1.98582 0.28612 1.22603 0.282705 0.755294 0.749223C0.284564 1.21574 0.281148 1.97553 0.747667 2.44626L1.6 1.60156L2.45233 0.756852ZM15.0744 15.1976L15.9267 14.3529L2.45233 0.756852L1.6 1.60156L0.747667 2.44626L14.2221 16.0424L15.0744 15.1976Z" fill="#151200"/>
+<path d="M1.2 16.2533V0.000108719" stroke-width="2.4" stroke="#151200"/>
+<path d="M16 1.20136H0" stroke-width="2.4" stroke="#151200"/>
+</g>
+</defs>
+<use href="#arrow" transform="translate(52 19) rotate(90) scale(2)"/>
+<use href="#arrow" transform="translate(125 52) rotate(180) scale(2)"/>
+<use href="#arrow" transform="translate(92 125) rotate(270) scale(2)"/>
+<use href="#arrow" transform="translate(19 92) scale(2)"/>
+</svg>
